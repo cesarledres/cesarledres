@@ -1,5 +1,9 @@
 ## Hi there 👋
 
+### Linguagens
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+
 <!--
 **cesarledres/cesarledres** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
